@@ -157,7 +157,7 @@
   body.light .palco .num{color:var(--txt)}
   .palco .tag{font-size:.82rem;color:var(--mut)}
   .entrar{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -201,7 +201,7 @@
 
 <main>
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">En resumen</span>
+  <span class="kicker chip">Para qué sirve este kit</span>
   <p><strong>Imersão Jarvis 3D es un evento gratis que se abre en el navegador.</strong> Está pensado para quienes usan IA todos los días y quieren un asistente propio, al que aquí llamamos Jarvis. Recorres 6 etapas en un hangar, un galpón virtual en 3D. Cada etapa incluye un video o material, una tarea y una señal clara de que está lista. El recorrido te lleva a un asistente que te recuerda y te pide tu OK antes de una acción arriesgada. Puedes visitar el evento desde la computadora o el celular, pero las tareas para crearlo se hacen en la computadora.</p>
   <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="Entra al hangar, mira la pantalla grande, haz la tarea, coloca la pieza, 6 etapas y cómo se hizo" loading="lazy" style="width:100%;display:block"></figure>
 </div></section>
@@ -285,6 +285,58 @@
     <li>Marcar una etapa como hecha no comprueba tu trabajo. Tú lo compruebas con el punto «listo cuando» de cada escenario.</li>
     <li>Es una página abierta, sin fecha ni transmisión en vivo. Puedes avanzar a tu ritmo.</li>
   </ul></div>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Cuánto cuesta</span>
+<h2>Qué es gratis y qué gasta IA</h2>
+<p class="sub">El evento, los cursos y las guías son gratis, y la visita no gasta IA. Para crear tu Jarvis, usas una IA gratis en tu computadora, una suscripción tuya o una IA de pago en la nube. La etapa de voz pide una computadora potente. Consulta los precios en el sitio oficial.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>Con tu suscripción, Codex o Claude Code te ayuda a crear la voz y analiza tu página. Eso gasta el límite del plan.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sin IA</h3><p>El hangar 3D, el robot y tu progreso funcionan en el navegador, sin gastar IA. Ollama ejecuta la IA en tu computadora, sin cobro por uso.</p></div>
+<div class="cu-c"><h3>🔌 Servicio externo</h3><p>Los videos se abren en YouTube, sin costo. En la etapa 2, la IA en la nube es opcional y de pago. La visita no pide clave de API.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quién lo hace</th><th>Qué gasta</th><th>Dónde se cambia el modelo</th></tr>
+<tr><td data-l="Etapa">Visitar el hangar y marcar las etapas</td><td data-l="Quién lo hace">⚙️ navegador</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Ver los videos en la pantalla gigante</td><td data-l="Quién lo hace">🔌 YouTube</td><td data-l="Qué gasta">gratis</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Ejecutar el primer agente en la computadora</td><td data-l="Quién lo hace">🧠 IA local, con Ollama</td><td data-l="Qué gasta">gratis</td><td data-l="Dónde se cambia el modelo">en el curso de la etapa, fuera de este kit</td></tr>
+<tr><td data-l="Etapa">Crear el asistente seguro</td><td data-l="Quién lo hace">🧠 IA local o en la nube</td><td data-l="Qué gasta">gratis en la computadora; de pago en la nube</td><td data-l="Dónde se cambia el modelo">en la guía de la etapa, fuera de este kit</td></tr>
+<tr><td data-l="Etapa">Poner a Jarvis en Telegram</td><td data-l="Quién lo hace">🧠 Codex o IA local</td><td data-l="Qué gasta">límite de tu plan o gratis en la computadora</td><td data-l="Dónde se cambia el modelo">en el curso de la etapa, fuera de este kit</td></tr>
+<tr><td data-l="Etapa">Crear la voz de Jarvis</td><td data-l="Quién lo hace">🧠 Claude Code o Codex</td><td data-l="Qué gasta">límite de tu plan</td><td data-l="Dónde se cambia el modelo">el modelo de la sesión abierta</td></tr>
+<tr><td data-l="Etapa">Pegar la solicitud para estudiar tu página</td><td data-l="Quién lo hace">🧠 Claude Code o Codex</td><td data-l="Qué gasta">límite de tu plan</td><td data-l="Dónde se cambia el modelo">el modelo de la sesión abierta</td></tr>
+</table></div>
+<p class="cu-n">Lo que más encarece es la IA de pago en la nube o una computadora con una tarjeta de video potente; los requisitos y la elección del modelo están en el curso o la guía de cada etapa.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">Qué incluye el kit</span>
+<h2>Todo lo que recibes, en una lista</h2>
+<p class="sub">Este kit te ayuda a seguir, paso a paso, el camino hasta un asistente de IA propio y a ver cómo se hizo el evento en 3D, para adaptar la idea a una página tuya. Para eso, recibes todo lo que está en la lista de abajo. El evento es gratis y se abre en el navegador. Para ejecutar tu copia, necesitas Python 3; para repetir los pedidos a la IA, una suscripción que incluya Codex.</p>
+<div class="duas">
+<div class="bloco">
+<h3>El evento</h3>
+<ul class="lista sim">
+<li><div><strong>Hangar en 3D</strong><span>muestra un galpón virtual con 6 escenarios, por donde te mueves con teclado, mouse o pantalla táctil.</span></div></li>
+<li><div><strong>Robot que se completa</strong><span>encaja una o dos piezas con cada etapa que marcas como lista, hasta completar las 8.</span></div></li>
+<li><div><strong>Programa de las 6 etapas</strong><span>reúne lo que ganas, los cursos y guías, la tarea y la señal de que está lista de cada etapa; cuatro de ellas tienen video en el escenario.</span></div></li>
+<li><div><strong>Agenda y modo sin 3D</strong><span>lista las etapas listas y las pendientes, y abre el mismo programa en una página común si el 3D falla.</span></div></li>
+<li><div><strong>Progreso guardado</strong><span>guarda tu nombre y las etapas listas en tu navegador, para que continúes después en el mismo dispositivo.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Lo que viene incluido</h3>
+<ul class="lista sim">
+<li><div><strong>Página de cómo se hizo</strong><span>muestra la línea de tiempo de la creación, con tiempo, costo equivalente, imágenes y lo que salió mal.</span></div></li>
+<li><div><strong>Briefing del proyecto (en portugués)</strong><span>describe lo que el evento debe tener y lo que no puede tener, y sirve de modelo para el tuyo.</span></div></li>
+<li><div><strong>8 pedidos hechos a la IA</strong><span>trae los textos usados para crear el programa, el hangar, los ajustes y el video en la pantalla gigante.</span></div></li>
+<li><div><strong>Revisiones con imágenes</strong><span>registra lo que se aprobó, lo que se rechazó y cómo se veía la pantalla en varias fases de la creación.</span></div></li>
+<li><div><strong>Guion de las locuciones (en portugués)</strong><span>trae la locución de cada escenario e indica de qué parte de la página original salió.</span></div></li>
+<li><div><strong>Verificador del programa</strong><span>compara etapas, piezas y enlaces con la página original y señala los errores. Usa Python y sirve solo para este evento.</span></div></li>
+<li><div><strong>Programas de apoyo</strong><span>abren el evento en tu red, envían un pedido a Codex y suman tiempo y costo. Requieren Python; el envío, también Linux.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="comecar"><div class="wrap">

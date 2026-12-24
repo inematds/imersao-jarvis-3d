@@ -29,6 +29,36 @@ Usa ese proyecto solo como referencia. Después revisa mi página en este proyec
 Todavía no cambies nada. Muéstrame el plan y espera a que te diga que sí.
 ```
 
+## Cuánto cuesta
+
+El evento, los cursos y las guías son gratis, y la visita no gasta IA. Para crear tu Jarvis, usas una IA gratis en tu computadora, una suscripción tuya o una IA de pago en la nube. La etapa de voz pide una computadora potente. Consulta los precios en el sitio oficial.
+
+- **🧠 IA:** Con tu suscripción, Codex o Claude Code te ayuda a crear la voz y analiza tu página. Eso gasta el límite del plan.
+- **⚙️ Programa, sin IA:** El hangar 3D, el robot y tu progreso funcionan en el navegador, sin gastar IA. Ollama ejecuta la IA en tu computadora, sin cobro por uso.
+- **🔌 Servicio externo:** Los videos se abren en YouTube, sin costo. En la etapa 2, la IA en la nube es opcional y de pago. La visita no pide clave de API.
+
+## Qué incluye el kit
+
+Este kit te ayuda a seguir, paso a paso, el camino hasta un asistente de IA propio y a ver cómo se hizo el evento en 3D, para adaptar la idea a una página tuya. Para eso, recibes lo siguiente:
+
+**El evento**
+
+- **[Hangar en 3D](src/mundo.js)**: muestra un galpón virtual con 6 escenarios, por donde te mueves con teclado, mouse o pantalla táctil.
+- **[Robot que se completa](src/robo.js)**: encaja una o dos piezas con cada etapa que marcas como lista, hasta completar las 8.
+- **[Programa de las 6 etapas](conteudo/evento.json)**: reúne lo que ganas, los cursos y guías, la tarea y la señal de que está lista de cada etapa; cuatro de ellas tienen video en el escenario.
+- **[Agenda y modo sin 3D](src/interface.js)**: lista las etapas listas y las pendientes, y abre el mismo programa en una página común si el 3D falla.
+- **[Progreso guardado](src/progresso.js)**: guarda tu nombre y las etapas listas en tu navegador, para que continúes después en el mismo dispositivo.
+
+**Lo que viene incluido**
+
+- **[Página de cómo se hizo](processo/index.html)**: muestra la línea de tiempo de la creación, con tiempo, costo equivalente, imágenes y lo que salió mal.
+- **[Briefing del proyecto (en portugués)](processo/BRIEFING.md)**: describe lo que el evento debe tener y lo que no puede tener, y sirve de modelo para el tuyo.
+- **[8 pedidos hechos a la IA](processo/prompts)**: trae los textos usados para crear el programa, el hangar, los ajustes y el video en la pantalla gigante.
+- **[Revisiones con imágenes](processo/revisoes)**: registra lo que se aprobó, lo que se rechazó y cómo se veía la pantalla en varias fases de la creación.
+- **[Guion de las locuciones (en portugués)](conteudo/roteiro.md)**: trae la locución de cada escenario e indica de qué parte de la página original salió.
+- **[Verificador del programa](tools/validar_conteudo.py)**: compara etapas, piezas y enlaces con la página original y señala los errores. Usa Python y sirve solo para este evento.
+- **[Programas de apoyo](tools)**: abren el evento en tu red, envían un pedido a Codex y suman tiempo y costo. Requieren Python; el envío, también Linux.
+
 ---
 
 ## Instalación técnica

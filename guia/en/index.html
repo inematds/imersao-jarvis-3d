@@ -157,7 +157,7 @@
   body.light .palco .num{color:var(--txt)}
   .palco .tag{font-size:.82rem;color:var(--mut)}
   .entrar{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -201,7 +201,7 @@
 
 <main>
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">In brief</span>
+  <span class="kicker chip">What this kit is for</span>
   <p><strong>Imersão Jarvis 3D is a free event that opens in your browser.</strong> It is for people who use AI every day and want an assistant of their own, called Jarvis here. You walk through 6 stages in a hangar, a virtual 3D workspace. Each stage has a video or other material, a task, and a clear sign that it is done. The path leads to an assistant that remembers you and asks for your OK before taking a risky action. You can visit the event on a computer or phone, but the build tasks are done on a computer.</p>
   <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="Enter the hangar, watch on the big screen, do the task, fit the piece, 6 stages and how it was made" loading="lazy" style="width:100%;display:block"></figure>
 </div></section>
@@ -285,6 +285,58 @@
     <li>Marking a stage as done does not check your work. You check it yourself using the “done when” item on each platform.</li>
     <li>It is an open page with no date and no live stream. Go at your own pace.</li>
   </ul></div>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">How much it costs</span>
+<h2>What’s free and what uses AI</h2>
+<p class="sub">The event, the courses, and the guides are free, and visiting uses no AI. To build Jarvis, you use a free AI on your computer, your own subscription, or a paid AI in the cloud. The voice stage needs a powerful computer. Check the prices on the official site.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 AI</h3><p>On your subscription, Codex or Claude Code helps build the voice and analyzes your page. This uses your plan's limit.</p></div>
+<div class="cu-c"><h3>⚙️ Software, no AI</h3><p>The 3D hangar, the robot, and your progress run in the browser, without using AI. Ollama runs the AI on your computer, with no usage charges.</p></div>
+<div class="cu-c"><h3>🔌 External service</h3><p>The videos open on YouTube, at no cost. In stage 2, the AI in the cloud is optional and paid. Visiting does not require an API key.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Step</th><th>Who does it</th><th>What it uses</th><th>Where to change the model</th></tr>
+<tr><td data-l="Step">Visit the hangar and mark the stages as done</td><td data-l="Who does it">⚙️ browser</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Watch the videos on the big screen</td><td data-l="Who does it">🔌 YouTube</td><td data-l="What it uses">free</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Run your first agent on your computer</td><td data-l="Who does it">🧠 local AI, through Ollama</td><td data-l="What it uses">free</td><td data-l="Where to change the model">in the stage's course, outside this kit</td></tr>
+<tr><td data-l="Step">Build the safe assistant</td><td data-l="Who does it">🧠 local or cloud AI</td><td data-l="What it uses">free on your computer; paid in the cloud</td><td data-l="Where to change the model">in the stage's guide, outside this kit</td></tr>
+<tr><td data-l="Step">Put Jarvis on Telegram</td><td data-l="Who does it">🧠 Codex or local AI</td><td data-l="What it uses">your plan's limit or free on your computer</td><td data-l="Where to change the model">in the stage's course, outside this kit</td></tr>
+<tr><td data-l="Step">Build Jarvis's voice</td><td data-l="Who does it">🧠 Claude Code or Codex</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Paste the request to study your page</td><td data-l="Who does it">🧠 Claude Code or Codex</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+</table></div>
+<p class="cu-n">What raises the cost most is paid AI in the cloud or a computer with a powerful graphics card; the requirements and the choice of model are covered in each stage's course or guide.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">What’s in the kit</span>
+<h2>Everything you get, in one list</h2>
+<p class="sub">This kit helps you follow, step by step, the path to an AI assistant of your own and see how the 3D event was made, so you can adapt the idea to a page of yours. You get everything in the list below. The event is free and opens in your browser. To run your own copy, you need Python 3; to repeat the requests to the AI, you need a subscription that includes Codex.</p>
+<div class="duas">
+<div class="bloco">
+<h3>The event</h3>
+<ul class="lista sim">
+<li><div><strong>3D hangar</strong><span>shows a virtual hangar with 6 stages, which you walk through using a keyboard, mouse, or touch.</span></div></li>
+<li><div><strong>Robot that builds itself</strong><span>adds one or two parts for each stage you mark as done, until all 8 are in place.</span></div></li>
+<li><div><strong>Program for the 6 stages</strong><span>brings together the payoff, the courses and guides, the task, and the sign that each stage is done; four of them have a video on the stage.</span></div></li>
+<li><div><strong>Agenda and non-3D mode</strong><span>lists the stages done and still to do, and opens the same program as a regular page if the 3D fails.</span></div></li>
+<li><div><strong>Saved progress</strong><span>keeps your name and the stages you have done in your browser, so you can pick up later on the same device.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What comes with it</h3>
+<ul class="lista sim">
+<li><div><strong>How it was made page</strong><span>shows the timeline of the build, with time, equivalent cost, images, and what went wrong.</span></div></li>
+<li><div><strong>Project brief (in Portuguese)</strong><span>describes what the event must have and what it cannot have, and works as a template for yours.</span></div></li>
+<li><div><strong>8 requests made to the AI</strong><span>contains the texts used to create the program, the hangar, the adjustments, and the video on the big screen.</span></div></li>
+<li><div><strong>Reviews with images</strong><span>records what passed, what was rejected, and how the screen looked at several points in the build.</span></div></li>
+<li><div><strong>Script for the spoken lines (in Portuguese)</strong><span>contains the lines for each stage and points to the part of the original page each one came from.</span></div></li>
+<li><div><strong>Program checker</strong><span>checks stages, parts, and links against the original page and points out the errors. It uses Python and works only for this event.</span></div></li>
+<li><div><strong>Support programs</strong><span>open the event on your network, send a request to Codex, and add up time and cost. They require Python; sending also requires Linux.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="comecar"><div class="wrap">

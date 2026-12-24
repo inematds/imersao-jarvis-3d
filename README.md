@@ -29,6 +29,36 @@ Use esse projeto só como referência. Depois olhe a minha página neste projeto
 Não mude nada ainda. Mostre o plano e espere eu dizer sim.
 ```
 
+## Quanto custa
+
+O evento, os cursos e os guias são grátis, e a visita não gasta IA. Para montar o Jarvis, você usa uma IA grátis no seu computador, uma assinatura sua ou uma IA paga na nuvem. A etapa de voz pede um computador forte. Confira os preços no site oficial.
+
+- **🧠 IA:** Na sua assinatura, o Codex ou o Claude Code ajuda a montar a voz e analisa a sua página. Isso gasta o limite do plano.
+- **⚙️ Programa, sem IA:** O hangar 3D, o robô e o seu progresso rodam no navegador, sem gastar IA. O Ollama roda a IA no seu computador, sem cobrança por uso.
+- **🔌 Serviço externo:** Os vídeos abrem pelo YouTube, sem custo. Na etapa 2, a IA na nuvem é opcional e paga. A visita não pede chave de API.
+
+## O que vem no kit
+
+Este kit serve para você seguir, passo a passo, o caminho até um assistente de IA só seu e ver como o evento em 3D foi feito, para adaptar a ideia a uma página sua. Para isso, você recebe:
+
+**O evento**
+
+- **[Hangar em 3D](src/mundo.js)**: mostra um galpão virtual com 6 palcos, por onde você anda com teclado, mouse ou toque.
+- **[Robô que se completa](src/robo.js)**: encaixa uma ou duas peças a cada etapa que você marca como feita, até completar as 8.
+- **[Programação das 6 etapas](conteudo/evento.json)**: reúne o ganho, os cursos e guias, a tarefa e o sinal de pronto de cada etapa; quatro delas têm vídeo no palco.
+- **[Agenda e modo sem 3D](src/interface.js)**: lista as etapas feitas e a fazer, e abre a mesma programação em página comum se o 3D falhar.
+- **[Progresso salvo](src/progresso.js)**: guarda seu nome e as etapas feitas no seu navegador, para você continuar depois no mesmo aparelho.
+
+**O que vem junto**
+
+- **[Página de como foi feito](processo/index.html)**: mostra a linha do tempo da criação, com tempo, custo equivalente, imagens e o que deu errado.
+- **[Briefing do projeto](processo/BRIEFING.md)**: descreve o que o evento precisa ter e o que não pode ter, e serve de modelo para o seu.
+- **[8 pedidos feitos à IA](processo/prompts)**: traz os textos usados para criar a programação, o hangar, os ajustes e o vídeo no telão.
+- **[Revisões com imagens](processo/revisoes)**: registra o que passou, o que foi reprovado e como a tela estava em várias fases da criação.
+- **[Roteiro das falas](conteudo/roteiro.md)**: traz a fala de cada palco e aponta de qual trecho da página original ela saiu.
+- **[Conferidor da programação](tools/validar_conteudo.py)**: confere etapas, peças e links com a página original e aponta os erros. Usa Python e vale só para este evento.
+- **[Programas de apoio](tools)**: abrem o evento na sua rede, enviam um pedido ao Codex e somam tempo e custo. Pedem Python; o envio, também Linux.
+
 ---
 
 ## Instalação técnica
